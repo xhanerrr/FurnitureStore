@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Furniture Store</string>
+    <string name="onboarding_title">Transform Your Home Into a Stylish with Haven</string>
+    <string name="get_started_btn">Get Started</string>
+</resources>

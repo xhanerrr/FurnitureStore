@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="transparent">#00000000</color>
+
+    <!-- ===== PRIMARY COLORS ===== -->
+    <color name="color_primary">#8C52FF</color>
+    <color name="color_primary_dark">#6A37D6</color>
+    <color name="color_primary_light">#B58CFF</color>
+
+    <!-- ===== SECONDARY COLORS ===== -->
+    <color name="color_secondary">#5CE1E6</color>
+    <color name="color_secondary_dark">#3CB8BD</color>
+    <color name="color_secondary_light">#A8F0F2</color>
+
+    <!-- ===== NEUTRALS ===== -->
+    <color name="color_black">#000000</color>
+    <color name="color_white">#FFFFFF</color>
+    <color name="color_grey_10">#F6F6F6</color>
+    <color name="color_grey_20">#EDEDED</color>
+    <color name="color_grey_40">#C8C8C8</color>
+    <color name="color_grey_60">#868686</color>
+    <color name="color_grey_80">#4A4A4A</color>
+
+    <!-- ===== TEXT COLORS ===== -->
+    <color name="text_primary">#222222</color>
+    <color name="text_secondary">#6E6E6E</color>
+    <color name="text_disabled">#B3B3B3</color>
+
+    <!-- ===== STATUS ===== -->
+    <color name="color_success">#4CAF50</color>
+    <color name="color_error">#FF5252</color>
+    <color name="color_warning">#FFC107</color>
+
+    <!-- ===== OVERLAYS ===== -->
+    <color name="overlay_dark_50">#80000000</color> <!-- 50% alpha -->
+    <color name="overlay_dark_70">#B3000000</color> <!-- 70% alpha -->
+    <color name="overlay_light_50">#80FFFFFF</color>
+
+</resources>

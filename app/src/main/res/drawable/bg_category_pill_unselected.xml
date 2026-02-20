@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <!-- Color de fondo base: casi transparente para el efecto glass/blur -->
+    <solid android:color="#22FFFFFF" />
+    <!-- Borde: Semitransparente para el contorno del cristal -->
+    <stroke
+        android:width="1dp"
+        android:color="#44FFFFFF" />
+    <!-- Esquinas: Muy redondeadas, pero como el contenido del BlurView es 40dpx40dp,
+         el Radio de 50dp lo hace un círculo. -->
+    <corners android:radius="50dp" />
+</shape>
